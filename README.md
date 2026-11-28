@@ -1,6 +1,6 @@
 # move37foundry.com
 
-Static site for Move 37 Foundry LLC: home, support and privacy pages. Plain HTML and CSS, no build step, no cookies, analytics or third-party requests (the privacy page promises this, so keep it true).
+Static site for Move 37 Foundry LLC: home, support and privacy pages. Plain HTML, CSS and one small script (`assets/board.js`, the playable Go board and scroll reveals). No build step, no cookies, analytics or third-party requests: the privacy page promises this, so keep it true.
 
 ## Preview locally
 
