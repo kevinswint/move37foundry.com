@@ -1,6 +1,10 @@
 # move37foundry.com
 
-Static site for Move 37 Foundry LLC: home, support and privacy pages. Plain HTML, CSS and one small script (`assets/board.js`, the playable Go board and scroll reveals). No build step, no cookies, analytics or third-party requests: the privacy page promises this, so keep it true.
+Static site for Move 37 Foundry LLC: home, support and privacy pages. Plain HTML, CSS and one small script (`assets/m37.js`: the Go board, the answer timer and the scroll fades). No build step, no cookies, analytics or third-party requests: the privacy page promises this, so keep it true.
+
+## The idea
+
+The home page is deliberately quiet. A hairline Go board draws itself, a single black stone lands on the fifth line (AlphaGo's move 37 against Lee Sedol, 2016), and the visitor is invited to answer. Hovering or tapping the stone shows `p ≈ 1/10,000`, the odds AlphaGo gave of a human playing it. Answering shows how long the visitor took next to Lee Sedol's roughly fifteen minutes. Below, seven short notes are numbered 31 to 37. The legal name, Support and Privacy links stay in the footer because Apple's organization enrollment and App Store listings need them.
 
 ## Preview locally
 
