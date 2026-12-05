@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3P99TCXMVQ.com.move37foundry.money"],
+        "components": [
+          { "/": "/plaid/oauth", "comment": "Banks return here after a login." }
+        ]
+      }
+    ]
+  }
+}

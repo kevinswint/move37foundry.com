@@ -34,6 +34,11 @@ After DNS resolves, turn on **Enforce HTTPS** in the repo's Settings → Pages.
 
 The site lists `hello@move37foundry.com`. It only works once email forwarding for that address is set up in Squarespace (Domains → move37foundry.com → Email → Email forwarding), pointing to the inbox that should receive it.
 
+## Bank logins for our app
+
+- `.well-known/apple-app-site-association` lets `https://move37foundry.com/plaid/oauth` open our iPhone app. Banks send people there after a login. Apple caches the file, so a change can take a day to reach phones. Removing it breaks bank logins.
+- `plaid/oauth.html` is what shows if that link opens in a browser instead. Keep it free of scripts: the address can carry a one-time login reference.
+
 ## Before publishing an app
 
 App Store Connect asks for a privacy policy URL and a support URL: use https://move37foundry.com/privacy.html and https://move37foundry.com/support.html. If the app collects any personal data, add a section for it to `privacy.html` and update the "Last updated" date before release.
